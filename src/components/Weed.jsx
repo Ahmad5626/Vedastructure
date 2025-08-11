@@ -192,6 +192,9 @@ export default function ChooseYourWeed() {
     }
   }
 
+
+
+
   const ProductCard = ({ product }) => (
     <Card className="bg-gray-100 border-0 hover:shadow-lg transition-shadow duration-300 h-full">
       <CardContent className="p-4 flex flex-col h-full">

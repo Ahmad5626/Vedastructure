@@ -26,9 +26,9 @@ export default function Header() {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <div className="flex items-center space-x-2">
-              <div className="text-green-700 font-bold text-lg">
+              <a href="/" className="text-green-700 font-bold text-lg">
                 <img src="./assets/img/logo.png" alt="Logo" className="h-12" />
-              </div>
+              </a>
             </div>
 
             {/* Search Bar - Hidden on mobile, shown on tablet+ */}
@@ -89,7 +89,7 @@ export default function Header() {
         <div className="hidden md:block border-t border-gray-200">
           <div className="max-w-7xl mx-auto px-4">
             <nav className="flex items-center space-x-12 py-3 justify-center">
-              <a href="#" className="text-gray-700 hover:text-primary font-medium">
+              <a href="/Category" className="text-gray-700 hover:text-primary font-medium">
                 Shop All
               </a>
 
@@ -160,17 +160,16 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Mobile Navigation Menu */}
+        
         {isMobileMenuOpen && (
           <div className="md:hidden border-t border-gray-200 bg-white">
             <div className="px-4 py-4 space-y-4">
-              {/* Mobile Account Link */}
+              
               <div className="flex items-center space-x-2 text-gray-700 hover:text-primary cursor-pointer py-2 border-b border-gray-100">
                 <User className="w-4 h-4" />
                 <span className="text-sm font-medium">Your Account</span>
               </div>
 
-              {/* Mobile Navigation Links */}
               <nav className="space-y-4">
                 <a href="#" className="block text-gray-700 hover:text-primary font-medium py-2">
                   Shop All
